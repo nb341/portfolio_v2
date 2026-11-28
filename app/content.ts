@@ -182,6 +182,7 @@ export const experience: Experience[] = [
     highlights: [
       "Built responsive React interfaces from Figma with Chakra UI, ApexCharts, Redux, and React Context. Used Zod to validate data-driven forms.",
       "Built two .NET REST APIs with Entity Framework as part of the bank’s first direct, synchronous IBM MDM SOAP integration. Implemented change detection to prevent duplicate updates.",
+      "Tested React applications with Cypress, Jest, and Testing Library, and tested .NET code with xUnit.",
       "Automated tests, Docker builds, and deployments with a self-hosted Azure DevOps agent, reducing deployment time from 15 minutes to 30 seconds.",
       "Improved FATCA data quality by over 40% with business analysts by adding validation rules to SSIS packages and SQL Server stored procedures.",
       "Implemented Entra ID SSO with MSAL, token validation, and role-based access. Managed TLS certificates for six domains through Azure Key Vault.",
@@ -210,7 +211,7 @@ export const capabilities = [
   { title: "APIs & data", description: "Application services, enterprise integrations, and reporting workflows.", skills: ["C# / .NET", "Entity Framework Core", "Node.js", "NestJS", "Django", "REST", "GraphQL", "SOAP", "PostgreSQL", "SQL Server", "SSIS", "Pentaho"] },
   { title: "Cloud & delivery", description: "Infrastructure as code, automated deployments, and container optimization.", skills: ["AWS", "Azure", "Terraform CDKTN", "Docker", "GitHub Actions", "Azure DevOps", "NGINX", "Bash", "jq"] },
   { title: "Observability & identity", description: "Production diagnostics and access controls for applications that handle sensitive data.", skills: ["Grafana", "OpenTelemetry", "Prometheus", "Loki", "Tempo", "Entra ID", "Google Workspace", "SSO", "RBAC", "Azure Key Vault"] },
-  { title: "Testing & AI-assisted development", description: "Reviewable changes backed by acceptance criteria, automated tests, and code review.", skills: ["Playwright", "Cypress", "Jest", "xUnit", "Gherkin", "Lighthouse", "Claude Code", "Codex", "Cursor"] },
+  { title: "Testing & AI-assisted development", description: "Reviewable changes backed by acceptance criteria, automated tests, and code review.", skills: ["Playwright", "Cypress", "Jest", "Testing Library", "xUnit", "Gherkin", "Lighthouse", "Claude Code", "Codex", "Cursor"] },
 ];
 
 export const education = [
